@@ -132,6 +132,24 @@ Status    : [████████████████████] Compl
 ```
 > Implemented a fully pipelined MIPS32 processor in Verilog to run drone search-and-rescue edge workloads. Hazard detection, forwarding units, and pipeline stall logic included.
 
+---
+
+### 🔵 `BeagleBone Black · Linux Device Drivers`
+
+```
+Platform  : BeagleBone Black (AM335x, ARM Cortex-A8) · Embedded Linux
+Lang      : C (kernel space)
+Key work  : Character device drivers - kernel modules, probe/remove,
+            file_operations, ioctl, procfs / sysfs, userspace-to-kernel data exchange
+Workflow  : Cross-compilation for ARM Cortex-A, kernel + DTB deploy,
+            ext4 / FAT16 filesystems, Debian-based BBB image internals
+Next      : Yocto - custom BSP and Linux image built from source
+Status    : [████████░░░░░░░░░░░░] Active development
+```
+> Moving one layer down the stack from bare-metal firmware: kernel internals and character device drivers running on real hardware, with a custom Yocto BSP as the next milestone.
+
+---
+
 **`$ ls ./projects/early-learning/`**
 
 | Repo | Focus |
