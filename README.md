@@ -116,7 +116,7 @@ Lang      : C (bare-metal + HAL)
 Key work  : 20+ projects - GPIO, timers, PWM, ADC/DAC, SPI, I2C, UART, DMA,
             watchdogs, USB DFU, FreeRTOS, thread-aware J-Link debugging
 Debug     : J-Link Pro (RTOS-aware) + Comidox CP317 logic analyzer (PulseView/sigrok)
-Status    : [████████████████████] Active development
+Status    : [████████████████████] Complete
 ```
 > Register-level peripheral driver stack progressing from HAL to bare-metal. Real bugs solved on hardware: DMA restart edge cases, ISR timing races, watchdog window violations, USB DFU boot sequencing, and I2C peripheral bring-up validated against schematic-level address checks rather than assumed defaults.
 
