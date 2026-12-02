@@ -1,8 +1,8 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00FFFF&center=true&vCenter=true&width=500&height=45&lines=Shrutik+KaPatel;Embedded+Firmware+%2B+Embedded+Linux+Engineer;Bare-Metal+STM32+%2B+ARM+Cortex-M4;UART+%2F+SPI+%2F+I2C+%2F+DMA;Now%3A+Linux+Kernel+%2B+Device+Drivers;Open+to+Firmware+%26+Embedded+Linux+Roles)](https://github.com/Shrutik-KaPatel)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00FFFF&center=true&vCenter=true&width=500&height=45&lines=Shrutik+KaPatel;Embedded+Firmware+%2B+Embedded+Linux+Engineer;Ex-Brainbean+Firmware+Engineer;Bare-Metal+STM32+%2B+ARM+Cortex-M4;UART+%2F+SPI+%2F+I2C+%2F+DMA;Now%3A+Linux+Kernel+%2B+Device+Drivers;Open+to+Firmware+%26+Embedded+Linux+Roles)](https://github.com/Shrutik-KaPatel)
 
 [![terminal](https://github.com/Shrutik-KaPatel/Shrutik-KaPatel/raw/main/terminal.svg)](/Shrutik-KaPatel/Shrutik-KaPatel/blob/main/terminal.svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-shrutik--kapatel.github.io-00FFFF?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=00FFFF)](https://shrutik-kapatel.github.io) [![Email](https://img.shields.io/badge/Email-ka.patelshrutik37%40gmail.com-00FFFF?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=00FFFF)](mailto:ka.patelshrutik37@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00FFFF?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=00FFFF)](https://linkedin.com/in/shrutik-kapatel)
+[![Portfolio](https://img.shields.io/badge/Portfolio-shrutik--kapatel.github.io-00FFFF?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=00FFFF)](https://shrutik-kapatel.github.io) [![Email](https://img.shields.io/badge/Email-ka.patelshrutik37%40gmail.com-00FFFF?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=00FFFF)](mailto:ka.patelshrutik37@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00FFFF?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=00FFFF)](https://linkedin.com/in/shrutik-ka-patel-43aa661aa)
 
 ---
 
@@ -12,6 +12,7 @@
 typedef struct {
     char  *name;
     char  *degree;
+    char  *experience;
     char  *focus;
     char  *platform;
     char  *latest;
@@ -20,8 +21,9 @@ typedef struct {
 } Engineer_t;
 
 Engineer_t shrutik = {
-    .name         = "Shrutik KaPatel",
-    .degree       = "MEng Electrical Engineering - Carleton University",
+    .name         = "Shrutik Ka Patel",
+    .degree       = "MEng Practice (Electrical) - Carleton University",
+    .experience   = "Junior Firmware Engineer - Brainbean Technolabs (Jul 2025 to Aug 2026)",
     .focus        = "Bare-metal firmware, embedded Linux, on-device AI, IoT systems",
     .platform     = "STM32F407 (ARM Cortex-M4) + ESP32 + BeagleBone Black",
     .latest       = "SpinDoctor - edge-to-cloud predictive maintenance",
@@ -30,7 +32,29 @@ Engineer_t shrutik = {
 };
 ```
 
-I write firmware close to the metal - register-level peripheral drivers, interrupt-driven architectures, and DMA pipelines. My latest work adds real-time scheduling under FreeRTOS and on-device AI inference, wired end-to-end into a live cloud dashboard. I'm now pushing one layer down the stack: kernel internals, filesystems, and character device drivers on embedded Linux, with a custom BSP build as the next milestone. Still C, still close to real hardware.
+I write firmware close to the metal - register-level peripheral drivers, interrupt-driven architectures, and DMA pipelines. Professionally, I worked as a Junior Firmware Engineer at Brainbean Technolabs on a prototype pharmaceutical cleanroom monitor, running sensor acquisition, alarms, logging, and communication concurrently under FreeRTOS on an STM32. My latest personal work adds real-time scheduling under FreeRTOS and on-device AI inference, wired end-to-end into a live cloud dashboard. I'm now pushing one layer down the stack: kernel internals, filesystems, and character device drivers on embedded Linux, with a custom BSP build as the next milestone. Still C, still close to real hardware.
+
+---
+
+## `$ cat experience.log`
+
+### 🏢 Junior Firmware Engineer (Remote) · Brainbean Technolabs
+
+```
+Period    : Jul 2025 to Aug 2026
+Platform  : STM32 (FreeRTOS) + MAX31865 RTD interface (SPI) + ESP32 (UART)
+Lang      : C
+Key work  : Prototype pharmaceutical cleanroom monitor - FreeRTOS tasks, queues and
+            mutexes running sensor acquisition, alarm handling, logging and
+            communication concurrently
+Testing   : Host-side C unit tests with Unity + FFF (Fake Function Framework),
+            built with CMake, verifying firmware logic without hardware
+Debug     : Sensor and communication faults diagnosed on target with ST-Link + JTAG
+Analysis  : Pt100 RTD vs SHT35 for a regulated cleanroom (EU GMP Annex 1,
+            ISO 14644-1) - measurement-chain error across sensor, interface IC and ADC
+Workflow  : Remote team, Git + Linux toolchain, requirements to testable firmware
+            behaviour with a senior engineer
+```
 
 ---
 
@@ -50,7 +74,7 @@ I write firmware close to the metal - register-level peripheral drivers, interru
 
 ### 🔌 Protocols & Peripherals
 
-![UART](https://img.shields.io/badge/UART%2FDMA-00FFFF?style=flat-square&labelColor=0D1117) ![SPI](https://img.shields.io/badge/SPI-00FFFF?style=flat-square&labelColor=0D1117) ![I2C](https://img.shields.io/badge/I2C-00FFFF?style=flat-square&labelColor=0D1117) ![PWM](https://img.shields.io/badge/PWM-00FFFF?style=flat-square&labelColor=0D1117) ![ADC](https://img.shields.io/badge/ADC%2FDAC-00FFFF?style=flat-square&labelColor=0D1117) ![BLE](https://img.shields.io/badge/BLE-00FFFF?style=flat-square&labelColor=0D1117) ![WiFi](https://img.shields.io/badge/WiFi-00FFFF?style=flat-square&labelColor=0D1117) ![RS232](https://img.shields.io/badge/RS--232-00FFFF?style=flat-square&labelColor=0D1117) ![MQTT](https://img.shields.io/badge/MQTT-00FFFF?style=flat-square&labelColor=0D1117)
+![UART](https://img.shields.io/badge/UART%2FDMA-00FFFF?style=flat-square&labelColor=0D1117) ![SPI](https://img.shields.io/badge/SPI-00FFFF?style=flat-square&labelColor=0D1117) ![I2C](https://img.shields.io/badge/I2C-00FFFF?style=flat-square&labelColor=0D1117) ![PWM](https://img.shields.io/badge/PWM-00FFFF?style=flat-square&labelColor=0D1117) ![ADC](https://img.shields.io/badge/ADC%2FDAC-00FFFF?style=flat-square&labelColor=0D1117) ![BLE](https://img.shields.io/badge/BLE-00FFFF?style=flat-square&labelColor=0D1117) ![WiFi](https://img.shields.io/badge/WiFi-00FFFF?style=flat-square&labelColor=0D1117) ![RS232](https://img.shields.io/badge/RS--232-00FFFF?style=flat-square&labelColor=0D1117) ![MQTT](https://img.shields.io/badge/MQTT-00FFFF?style=flat-square&labelColor=0D1117) ![RTD](https://img.shields.io/badge/RTD%20(MAX31865)-00FFFF?style=flat-square&labelColor=0D1117)
 
 ### ☁️ Cloud Integration
 
@@ -62,7 +86,7 @@ I write firmware close to the metal - register-level peripheral drivers, interru
 
 ### 🛠️ Debug & Toolchain
 
-![JLink](https://img.shields.io/badge/J--Link%20Pro-Thread--Aware%20Debug-8B9BB4?style=flat-square&labelColor=0D1117) ![LogicAnalyzer](https://img.shields.io/badge/Logic%20Analyzer-PulseView%2Fsigrok-8B9BB4?style=flat-square&labelColor=0D1117) ![CubeIDE](https://img.shields.io/badge/STM32CubeIDE-Firmware%20IDE-8B9BB4?style=flat-square&labelColor=0D1117) ![CMake](https://img.shields.io/badge/CMake-Build%20System-8B9BB4?style=flat-square&labelColor=0D1117&logo=cmake&logoColor=8B9BB4) ![ESPIDF](https://img.shields.io/badge/ESP--IDF-SDK-8B9BB4?style=flat-square&labelColor=0D1117&logo=espressif&logoColor=8B9BB4) ![GCC](https://img.shields.io/badge/GCC-ARM%20Toolchain-8B9BB4?style=flat-square&labelColor=0D1117&logo=gnu&logoColor=8B9BB4) ![Git](https://img.shields.io/badge/Git-Version%20Control-8B9BB4?style=flat-square&labelColor=0D1117&logo=git&logoColor=8B9BB4)
+![JLink](https://img.shields.io/badge/J--Link%20Pro-Thread--Aware%20Debug-8B9BB4?style=flat-square&labelColor=0D1117) ![LogicAnalyzer](https://img.shields.io/badge/Logic%20Analyzer-PulseView%2Fsigrok-8B9BB4?style=flat-square&labelColor=0D1117) ![CubeIDE](https://img.shields.io/badge/STM32CubeIDE-Firmware%20IDE-8B9BB4?style=flat-square&labelColor=0D1117) ![CMake](https://img.shields.io/badge/CMake-Build%20System-8B9BB4?style=flat-square&labelColor=0D1117&logo=cmake&logoColor=8B9BB4) ![ESPIDF](https://img.shields.io/badge/ESP--IDF-SDK-8B9BB4?style=flat-square&labelColor=0D1117&logo=espressif&logoColor=8B9BB4) ![GCC](https://img.shields.io/badge/GCC-ARM%20Toolchain-8B9BB4?style=flat-square&labelColor=0D1117&logo=gnu&logoColor=8B9BB4) ![Git](https://img.shields.io/badge/Git-Version%20Control-8B9BB4?style=flat-square&labelColor=0D1117&logo=git&logoColor=8B9BB4) ![STLink](https://img.shields.io/badge/ST--Link%20%2F%20JTAG-On--Target%20Debug-8B9BB4?style=flat-square&labelColor=0D1117) ![Unity](https://img.shields.io/badge/Unity%20%2B%20FFF-Host--Side%20Unit%20Tests-8B9BB4?style=flat-square&labelColor=0D1117)
 
 ---
 
