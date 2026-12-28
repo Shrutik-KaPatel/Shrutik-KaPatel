@@ -62,7 +62,7 @@ Workflow  : Remote team, Git + Linux toolchain, requirements to testable firmwar
 
 ### ⚙️ Core Platform
 
-![STM32](https://img.shields.io/badge/STM32F407-ARM%20Cortex--M4-00FFFF?style=flat-square&labelColor=0D1117&logo=stmicroelectronics&logoColor=00FFFF) ![ESP32](https://img.shields.io/badge/ESP32-IoT%20Gateway-00FFFF?style=flat-square&labelColor=0D1117&logo=espressif&logoColor=00FFFF) ![BeagleBone](https://img.shields.io/badge/BeagleBone%20Black-AM335x-00FFFF?style=flat-square&labelColor=0D1117&logo=linux&logoColor=00FFFF) ![C](https://img.shields.io/badge/C-Bare--Metal-00FFFF?style=flat-square&labelColor=0D1117&logo=c&logoColor=00FFFF) ![ARM](https://img.shields.io/badge/ARM-Cortex--M4-00FFFF?style=flat-square&labelColor=0D1117&logo=arm&logoColor=00FFFF) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-CMSIS--OS%20v2-00FFFF?style=flat-square&labelColor=0D1117&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32F407-ARM%20Cortex--M4-00FFFF?style=flat-square&labelColor=0D1117&logo=stmicroelectronics&logoColor=00FFFF) ![ESP32](https://img.shields.io/badge/ESP32-IoT%20Gateway-00FFFF?style=flat-square&labelColor=0D1117&logo=espressif&logoColor=00FFFF) ![BeagleBone](https://img.shields.io/badge/BeagleBone%20Black-AM335x-00FFFF?style=flat-square&labelColor=0D1117&logo=linux&logoColor=00FFFF) ![C](https://img.shields.io/badge/C-Bare--Metal-00FFFF?style=flat-square&labelColor=0D1117&logo=c&logoColor=00FFFF) ![ARM](https://img.shields.io/badge/ARM-Cortex--M4-00FFFF?style=flat-square&labelColor=0D1117&logo=arm&logoColor=00FFFF) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-CMSIS--RTOS%20v1%20%2F%20v2-00FFFF?style=flat-square&labelColor=0D1117&logoColor=white)
 
 ### 🐧 Embedded Linux
 
@@ -74,7 +74,7 @@ Workflow  : Remote team, Git + Linux toolchain, requirements to testable firmwar
 
 ### 🔌 Protocols & Peripherals
 
-![UART](https://img.shields.io/badge/UART%2FDMA-00FFFF?style=flat-square&labelColor=0D1117) ![SPI](https://img.shields.io/badge/SPI-00FFFF?style=flat-square&labelColor=0D1117) ![I2C](https://img.shields.io/badge/I2C-00FFFF?style=flat-square&labelColor=0D1117) ![PWM](https://img.shields.io/badge/PWM-00FFFF?style=flat-square&labelColor=0D1117) ![ADC](https://img.shields.io/badge/ADC%2FDAC-00FFFF?style=flat-square&labelColor=0D1117) ![BLE](https://img.shields.io/badge/BLE-00FFFF?style=flat-square&labelColor=0D1117) ![WiFi](https://img.shields.io/badge/WiFi-00FFFF?style=flat-square&labelColor=0D1117) ![RS232](https://img.shields.io/badge/RS--232-00FFFF?style=flat-square&labelColor=0D1117) ![MQTT](https://img.shields.io/badge/MQTT-00FFFF?style=flat-square&labelColor=0D1117) ![RTD](https://img.shields.io/badge/RTD%20(MAX31865)-00FFFF?style=flat-square&labelColor=0D1117)
+![UART](https://img.shields.io/badge/UART%2FDMA-00FFFF?style=flat-square&labelColor=0D1117) ![SPI](https://img.shields.io/badge/SPI-00FFFF?style=flat-square&labelColor=0D1117) ![I2C](https://img.shields.io/badge/I2C-00FFFF?style=flat-square&labelColor=0D1117) ![PWM](https://img.shields.io/badge/PWM-00FFFF?style=flat-square&labelColor=0D1117) ![ADC](https://img.shields.io/badge/ADC%2FDAC-00FFFF?style=flat-square&labelColor=0D1117) ![Bluetooth](https://img.shields.io/badge/Bluetooth%20Classic%20(HC--05)-00FFFF?style=flat-square&labelColor=0D1117) ![WiFi](https://img.shields.io/badge/WiFi-00FFFF?style=flat-square&labelColor=0D1117) ![RS232](https://img.shields.io/badge/RS--232-00FFFF?style=flat-square&labelColor=0D1117) ![MQTT](https://img.shields.io/badge/MQTT-00FFFF?style=flat-square&labelColor=0D1117) ![RTD](https://img.shields.io/badge/RTD%20(MAX31865)-00FFFF?style=flat-square&labelColor=0D1117)
 
 ### ☁️ Cloud Integration
 
@@ -95,7 +95,7 @@ Workflow  : Remote team, Git + Linux toolchain, requirements to testable firmwar
 ### 🔴 [`SpinDoctor`](https://github.com/Shrutik-KaPatel/SpinDoctor) · [`Live Dashboard →`](https://shrutik-kapatel.github.io/SpinDoctor/)
 
 ```
-Platform  : STM32F407 (FreeRTOS/CMSIS-OS v2) + ESP32 gateway
+Platform  : STM32F407 (FreeRTOS, CMSIS-RTOS v1) + ESP32 gateway
 Lang      : C - Embedded AI
 Key work  : NanoEdge AI CNN classifier @ 400Hz (SPI+DMA), dual-chip UART link,
             IWDG watchdog + hard fault handler with register dump,
@@ -108,7 +108,7 @@ Status    : [████████████████████] Featu
 
 ---
 
-### 🟡 [`stm32-playground`](https://github.com/Shrutik-KaPatel/stm32-playground)
+### 🟡 `stm32-playground` · private, walkthrough on request
 
 ```
 Platform  : STM32F407G-DISC1 · ARM Cortex-M4 @ 168 MHz
@@ -130,33 +130,23 @@ Lang      : Verilog HDL
 Key work  : 5-stage pipelined processor, edge preprocessing for drone SAR
 Status    : [████████████████████] Complete
 ```
-> Implemented a fully pipelined MIPS32 processor in Verilog to run drone search-and-rescue edge workloads. Hazard detection, forwarding units, and pipeline stall logic included.
+> Implemented a fully pipelined MIPS32 processor in Verilog to run drone search-and-rescue edge workloads. Data hazards are resolved by NOP scheduling.
 
 ---
 
-### 🔵 `BeagleBone Black · Linux Device Drivers`
+### 🔵 [`beaglebone-playground`](https://github.com/Shrutik-KaPatel/beaglebone-playground) · Embedded Linux
 
 ```
 Platform  : BeagleBone Black (AM335x, ARM Cortex-A8) · Embedded Linux
 Lang      : C (kernel space)
-Key work  : Character device drivers - kernel modules, probe/remove,
-            file_operations, ioctl, procfs / sysfs, userspace-to-kernel data exchange
+Done      : Board bring-up, boot chain traced, 5.10 kernel built from source and booted
+Learning  : Character device drivers - kernel modules, file_operations, ioctl, sysfs
 Workflow  : Cross-compilation for ARM Cortex-A, kernel + DTB deploy,
             ext4 / FAT16 filesystems, Debian-based BBB image internals
 Next      : Yocto - custom BSP and Linux image built from source
 Status    : [████████░░░░░░░░░░░░] Active development
 ```
-> Moving one layer down the stack from bare-metal firmware: kernel internals and character device drivers running on real hardware, with a custom Yocto BSP as the next milestone.
-
----
-
-**`$ ls ./projects/early-learning/`**
-
-| Repo | Focus |
-|---|---|
-| [`sensor-data-logger`](https://github.com/Shrutik-KaPatel/sensor-data-logger) | Structs, unions, enums for temp/voltage/pressure modeling |
-| [`UART-Command-Handler`](https://github.com/Shrutik-KaPatel/UART-Command-Handler) | Linked-list command queue, volatile ISR flags, multi-file extern |
-| [`Sensor_data`](https://github.com/Shrutik-KaPatel/Sensor_data) | Dynamic sensor buffer with linked lists, embedded memory patterns |
+> Moving into embedded Linux: a custom kernel is running on real hardware, character drivers are next, and a custom Yocto BSP comes after that.
 
 ---
 
